@@ -214,7 +214,7 @@ Distributed under the MIT License. See [`LICENSE`](LICENSE) for details.
 **Bryant Caballero** — full stack developer
 
 - Website: [dev.criollolabs.com](https://dev.criollolabs.com)
-- GitHub: [@eynort](https://github.com/bl4tcz)
+- GitHub: [@bl4tcz](https://github.com/bl4tcz)
 
 ---
 
