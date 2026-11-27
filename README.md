@@ -98,7 +98,7 @@ The client talks to the API at `http://localhost:3002/` (hard-coded in `client/s
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/eynort/CoursesLive.git
+git clone https://github.com/bl4tcz/CoursesLive.git
 cd CoursesLive
 npm install
 ```
@@ -214,7 +214,7 @@ Distributed under the MIT License. See [`LICENSE`](LICENSE) for details.
 **Bryant Caballero** — full stack developer
 
 - Website: [dev.criollolabs.com](https://dev.criollolabs.com)
-- GitHub: [@eynort](https://github.com/eynort)
+- GitHub: [@eynort](https://github.com/bl4tcz)
 
 ---
 
