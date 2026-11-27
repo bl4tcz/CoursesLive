@@ -8,9 +8,6 @@ const isBodyAUser = (req, res, next) => {
 	try {
 		const { name, lastName, mail, password } = req.body;
 
-		console.log(0, req.body);
-		console.log(1, name, lastName, mail, password);
-
 		// It first checks if the property exists and then checks if it is correct based on its pattern.
 		const validators = {
 			isNameIncorrect: !namePattern.test(name),
